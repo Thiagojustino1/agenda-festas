@@ -2741,5 +2741,22 @@
         "id":  167,
         "status":  "Montado",
         "updatedAt":  "2026-11-30T11:50:50.153Z"
+    },
+    {
+        "cliente":  "Claudia",
+        "evento":  "",
+        "dataMontagem":  "2026-12-06",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "",
+        "materiais":  "Painel 2,50 x 2,50",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  168,
+        "createdAt":  "2026-11-30T11:55:50.126Z",
+        "updatedAt":  "2026-11-30T11:55:50.126Z"
     }
 ]
