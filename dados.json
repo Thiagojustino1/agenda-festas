@@ -2826,5 +2826,22 @@
         "id":  172,
         "createdAt":  "2026-11-30T17:13:27.544Z",
         "updatedAt":  "2026-11-30T17:13:27.544Z"
+    },
+    {
+        "cliente":  "Tribuna do Norte",
+        "evento":  "",
+        "dataMontagem":  "2026-12-02",
+        "horario":  "11:00",
+        "dataEvento":  "",
+        "local":  "Local: SESC – Rio Branco, Natal/RN",
+        "materiais":  "Painel 2,00 x 2,00",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  173,
+        "createdAt":  "2026-11-30T17:33:55.824Z",
+        "updatedAt":  "2026-11-30T17:33:55.824Z"
     }
 ]
