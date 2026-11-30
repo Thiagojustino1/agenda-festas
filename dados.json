@@ -2846,6 +2846,8 @@
         "updatedAt":  "2026-11-30T17:33:55.824Z"
     },
     {
+        "createdAt":  "2026-11-30T18:58:07.942Z",
+        "id":  174,
         "cliente":  "Natália - Sapekas",
         "evento":  "Evento",
         "dataMontagem":  "2026-12-01",
@@ -2856,10 +2858,8 @@
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-
+                        "imagens/foto-mx3msu9l-1odx.jpg"
                     ],
-        "id":  174,
-        "createdAt":  "2026-11-30T18:58:07.942Z",
-        "updatedAt":  "2026-11-30T18:58:07.942Z"
+        "updatedAt":  "2026-11-30T18:58:43.158Z"
     }
 ]
