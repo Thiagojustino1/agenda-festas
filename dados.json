@@ -2428,13 +2428,13 @@
         "local":  "Condomínio monte Carlo , salão de festas - cophab",
         "materiais":  "Painel 2,50m x 2,80 m\n2 und Painel 1,10 x 2,50",
         "obs":  "(provavelmente consiga ir deixar até um dia antes )",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwtmahak-5v1.jpg"
                     ],
-        "id":  150,
         "createdAt":  "2026-11-23T18:46:44.807Z",
-        "updatedAt":  "2026-11-23T18:46:44.807Z"
+        "id":  150,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     },
     {
         "cliente":  "Nana Falcão",
@@ -2472,7 +2472,6 @@
     },
     {
         "createdAt":  "2026-11-24T13:20:29.491Z",
-        "id":  153,
         "cliente":  "Daiane",
         "evento":  "",
         "dataMontagem":  "2026-11-29",
@@ -2481,13 +2480,14 @@
         "local":  "Chacará hall",
         "materiais":  "portico 2,00 x 0,50 \n2 und portico 0,40 x 2,42\nPainel 2,00 x 2,50\nPainel meio boleado 0,70 x 2,00 \nPainel meio boleado 0,80 x 2,00\n2 und display 0,60 x 0,60\ndisplay 0,80 x 0,80",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwz29ojm-jl8.jpg",
                         "imagens/foto-mwz29owh-1w5m.jpg",
                         "imagens/foto-mwz29oyd-9kh.jpg"
                     ],
-        "updatedAt":  "2026-11-27T14:12:52.668Z"
+        "id":  153,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     },
     {
         "createdAt":  "2026-11-24T20:03:30.675Z",
@@ -2515,13 +2515,13 @@
         "local":  "",
         "materiais":  "2 painel 1,00 x 2,18\npiso 2,50 x 2,00",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mww181jn-o6f.jpg"
                     ],
-        "id":  155,
         "createdAt":  "2026-11-25T11:20:17.529Z",
-        "updatedAt":  "2026-11-25T11:20:17.529Z"
+        "id":  155,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     },
     {
         "createdAt":  "2026-11-25T11:21:07.946Z",
@@ -2542,7 +2542,6 @@
     },
     {
         "createdAt":  "2026-11-25T11:45:13.302Z",
-        "id":  157,
         "cliente":  "Pedro Maia",
         "evento":  "",
         "dataMontagem":  "2026-11-29",
@@ -2551,14 +2550,15 @@
         "local":  "Di Trento",
         "materiais":  "Portico 3,40 x 0,70 \n2 und portico  laterais 1,10 x 2,00\npiso 4,60 x 5,00\n2 und adesivo mesa 1,25 x 0,60 \nPainel 4,00 x 2,40 ( 8 und prateleiras ) \n2 und barracas\npiso lona 9m x 4,20m",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwwf5qj0-1jkh.jpg",
                         "imagens/foto-mwwf5qt7-1oi2.jpg",
                         "imagens/foto-mwwf5qwj-ytg.jpg",
                         "imagens/foto-mwwi97xd-1xai.jpg"
                     ],
-        "updatedAt":  "2026-11-27T14:14:22.952Z"
+        "id":  157,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     },
     {
         "createdAt":  "2026-11-25T18:35:58.609Z",
@@ -2596,7 +2596,6 @@
     },
     {
         "createdAt":  "2026-11-26T14:24:10.912Z",
-        "id":  160,
         "cliente":  "Daiane",
         "evento":  "",
         "dataMontagem":  "2026-11-29",
@@ -2605,11 +2604,12 @@
         "local":  "Sal e brasa",
         "materiais":  "painel 3,00 x 2,80",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwxn8dl8-j9a.jpg"
                     ],
-        "updatedAt":  "2026-11-26T14:51:56.785Z"
+        "id":  160,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     },
     {
         "cliente":  "Daiane",
@@ -2726,7 +2726,6 @@
     },
     {
         "createdAt":  "2026-11-27T18:05:13.335Z",
-        "id":  167,
         "cliente":  "Jessica",
         "evento":  "aniversário",
         "dataMontagem":  "2026-11-29",
@@ -2735,11 +2734,12 @@
         "local":  "Let´s Party",
         "materiais":  "Painel 1,00 x 2,20 boleado\nPainel 1,00 x 2,30 boleado\nPainel 1,00 x 2,00\nPainel 0,80 x 2,00 ( que vai ter a cortina holográfica colada )\narco\n3 und display\ncubo 0,80 x 0,80 \n2 und cubo 0,40 x 0,80 \n2 cubo 0,60 x 0,60",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwzeoloe-s0m.jpg",
                         "imagens/foto-mwzf75lu-15tf.jpg"
                     ],
-        "updatedAt":  "2026-11-27T20:14:49.487Z"
+        "id":  167,
+        "status":  "Montado",
+        "updatedAt":  "2026-11-30T11:50:50.153Z"
     }
 ]
