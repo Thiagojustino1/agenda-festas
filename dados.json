@@ -2758,5 +2758,22 @@
         "id":  168,
         "createdAt":  "2026-11-30T11:55:50.126Z",
         "updatedAt":  "2026-11-30T11:55:50.126Z"
+    },
+    {
+        "cliente":  "Daiane",
+        "evento":  "",
+        "dataMontagem":  "2027-01-01",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "",
+        "materiais":  "Painel 2,40 x 2,40\npiso 2,40 x 2,40 \nadesivo 0,50 x 0,70 \ndisplay taça",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  169,
+        "createdAt":  "2026-11-30T14:04:50.535Z",
+        "updatedAt":  "2026-11-30T14:04:50.535Z"
     }
 ]
