@@ -2932,11 +2932,13 @@
         "updatedAt":  "2026-12-01T14:21:27.003Z"
     },
     {
+        "createdAt":  "2026-12-01T14:24:57.668Z",
+        "id":  179,
         "cliente":  "Emanuelle",
         "evento":  "Daniel",
-        "dataMontagem":  "2026-12-03",
+        "dataMontagem":  "2026-12-02",
         "horario":  "",
-        "dataEvento":  "",
+        "dataEvento":  "2026-12-03",
         "local":  "Let\u0027s Party - Rua Dr. Poty Nóbrega, 338 - Lagoa Nova, Natal - RN, 59056-180",
         "materiais":  "Painel central 1,30 x 2,65m\n02 Painéis 0,80x2,20m\nPiso 4,65x0,70m\n02 Cilindros P 1,35 x 0,43m",
         "obs":  "",
@@ -2944,9 +2946,7 @@
         "imagens":  [
                         "imagens/foto-mx4sgmu4-1mdw.jpg"
                     ],
-        "id":  179,
-        "createdAt":  "2026-12-01T14:24:57.668Z",
-        "updatedAt":  "2026-12-01T14:24:57.668Z"
+        "updatedAt":  "2026-12-01T14:49:53.604Z"
     },
     {
         "cliente":  "Emanuelle",
