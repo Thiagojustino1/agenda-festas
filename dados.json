@@ -2908,12 +2908,12 @@
         "dataEvento":  "",
         "local":  "avenida governador Silvio Pedrosa, 312, condomínio Manoel Augusto, apto 900, areia preta",
         "materiais":  "Painel 3,00 x 2,00",
-        "obs":  "",
+        "obs":  "Salão de festa - moradora Luanna",
         "status":  "Agendado",
         "imagens":  [
-
+                        "imagens/foto-mx4ycyzg-skx.jpg"
                     ],
-        "updatedAt":  "2026-12-01T13:02:18.296Z"
+        "updatedAt":  "2026-12-01T17:10:04.541Z"
     },
     {
         "cliente":  "Fabia",
