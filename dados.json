@@ -2863,9 +2863,11 @@
         "updatedAt":  "2026-11-30T18:58:43.158Z"
     },
     {
+        "createdAt":  "2026-12-01T11:36:05.460Z",
+        "id":  175,
         "cliente":  "Claudia",
         "evento":  "aniversário",
-        "dataMontagem":  "",
+        "dataMontagem":  "2026-12-26",
         "horario":  "",
         "dataEvento":  "",
         "local":  "Mangai - Lagoa Nova",
@@ -2875,8 +2877,6 @@
         "imagens":  [
 
                     ],
-        "id":  175,
-        "createdAt":  "2026-12-01T11:36:05.460Z",
-        "updatedAt":  "2026-12-01T11:36:05.460Z"
+        "updatedAt":  "2026-12-01T11:36:16.644Z"
     }
 ]
