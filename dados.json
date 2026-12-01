@@ -2912,5 +2912,22 @@
 
                     ],
         "updatedAt":  "2026-12-01T13:02:18.296Z"
+    },
+    {
+        "cliente":  "Fabia",
+        "evento":  "Construtora São Carlos",
+        "dataMontagem":  "2026-12-19",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "Região de Taborda – São José de Mipibu/RN CEP geral: 59162-000 - Rua do posto gauchão, Primeira granja ao lado direito, Portão alto cinza.",
+        "materiais":  "Painel 3,50 x 2,50m",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  178,
+        "createdAt":  "2026-12-01T14:21:27.003Z",
+        "updatedAt":  "2026-12-01T14:21:27.003Z"
     }
 ]
