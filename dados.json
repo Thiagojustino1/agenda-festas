@@ -2878,5 +2878,22 @@
 
                     ],
         "updatedAt":  "2026-12-01T11:36:16.644Z"
+    },
+    {
+        "cliente":  "Marcela",
+        "evento":  "aniversário",
+        "dataMontagem":  "2026-12-06",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "",
+        "materiais":  "Painel 5,00 x 3,00\nadesivo 5,00 x 3,00",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  176,
+        "createdAt":  "2026-12-01T12:41:27.041Z",
+        "updatedAt":  "2026-12-01T12:41:27.041Z"
     }
 ]
