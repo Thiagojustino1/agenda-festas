@@ -2861,5 +2861,22 @@
                         "imagens/foto-mx3msu9l-1odx.jpg"
                     ],
         "updatedAt":  "2026-11-30T18:58:43.158Z"
+    },
+    {
+        "cliente":  "Claudia",
+        "evento":  "aniversário",
+        "dataMontagem":  "",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "Mangai - Lagoa Nova",
+        "materiais":  "Painel 3,00 x 2,30",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  175,
+        "createdAt":  "2026-12-01T11:36:05.460Z",
+        "updatedAt":  "2026-12-01T11:36:05.460Z"
     }
 ]
