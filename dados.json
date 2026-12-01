@@ -2895,5 +2895,22 @@
         "id":  176,
         "createdAt":  "2026-12-01T12:41:27.041Z",
         "updatedAt":  "2026-12-01T12:41:27.041Z"
+    },
+    {
+        "cliente":  "Alberto",
+        "evento":  "",
+        "dataMontagem":  "2026-12-04",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "avenida governador Silvio Pedrosa, 312, condomínio Manoel Augusto, apto 900, areia preta",
+        "materiais":  "Painel 2,00 x 2,00",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  177,
+        "createdAt":  "2026-12-01T12:48:51.878Z",
+        "updatedAt":  "2026-12-01T12:48:51.878Z"
     }
 ]
