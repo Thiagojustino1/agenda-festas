@@ -2809,7 +2809,8 @@
                     ],
         "id":  171,
         "createdAt":  "2026-11-30T14:19:19.355Z",
-        "updatedAt":  "2026-11-30T14:19:19.355Z"
+        "deletedAt":  "2026-12-01T14:54:04.814Z",
+        "updatedAt":  "2026-12-01T14:54:04.814Z"
     },
     {
         "cliente":  "Natália - Sapekas",
