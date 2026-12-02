@@ -2654,14 +2654,14 @@
         "dataMontagem":  "2026-12-04",
         "horario":  "",
         "dataEvento":  "",
-        "local":  "Garden",
+        "local":  "Garden - Av Amintas Barros, 2673 Lagoa Nova",
         "materiais":  "Painel 3,50 x 2,40m",
         "obs":  "ATENÇÃO! O tamanho do painel MUDOU agora é 3,50 x 2,40m",
         "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx62ajt8-1et2.jpg"
                     ],
-        "updatedAt":  "2026-12-02T11:58:47.551Z"
+        "updatedAt":  "2026-12-02T12:00:48.827Z"
     },
     {
         "cliente":  "Sales",
