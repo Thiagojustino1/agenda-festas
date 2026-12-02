@@ -2883,21 +2883,21 @@
         "updatedAt":  "2026-12-01T11:36:16.644Z"
     },
     {
+        "createdAt":  "2026-12-01T12:41:27.041Z",
+        "id":  176,
         "cliente":  "Marcela",
         "evento":  "aniversário",
         "dataMontagem":  "2026-12-06",
         "horario":  "",
         "dataEvento":  "",
-        "local":  "",
+        "local":  "Salão de Festas – Condomínio Ecoville I",
         "materiais":  "Painel 5,00 x 3,00\nadesivo 5,00 x 3,00",
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
 
                     ],
-        "id":  176,
-        "createdAt":  "2026-12-01T12:41:27.041Z",
-        "updatedAt":  "2026-12-01T12:41:27.041Z"
+        "updatedAt":  "2026-12-02T12:49:13.299Z"
     },
     {
         "createdAt":  "2026-12-01T12:48:51.878Z",
