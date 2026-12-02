@@ -3018,5 +3018,23 @@
         "id":  183,
         "createdAt":  "2026-12-02T14:13:43.785Z",
         "updatedAt":  "2026-12-02T14:13:43.785Z"
+    },
+    {
+        "cliente":  "Supreme garden",
+        "evento":  "",
+        "dataMontagem":  "2026-12-05",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "Supreme Garden -  Lagoa Nova, Natal - RN, na Rua dos Tororós, 655",
+        "materiais":  "Lona 440 com ilhós e reforço de borda 3x2m\nLona 440 com ilhós e reforço de borda 6x2m",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+                        "imagens/foto-mx6dluug-1rxc.jpg",
+                        "imagens/foto-mx6dlv4l-lck.jpg"
+                    ],
+        "id":  184,
+        "createdAt":  "2026-12-02T17:04:39.582Z",
+        "updatedAt":  "2026-12-02T17:04:39.582Z"
     }
 ]
