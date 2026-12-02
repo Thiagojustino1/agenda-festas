@@ -2682,7 +2682,6 @@
     },
     {
         "createdAt":  "2026-11-27T14:54:38.177Z",
-        "id":  165,
         "cliente":  "Alexandra",
         "evento":  "XVII CONGRESSO DE SAÚDE",
         "dataMontagem":  "2026-12-01",
@@ -2691,7 +2690,6 @@
         "local":  "Praiamar Arena Hotel - Av. Sen. Salgado Filho, 1906 - Lagoa Nova (ao lado da Arena das Dunas",
         "materiais":  "LONA 03 Unidades Balcão 98x98cm\nLONA 300x220cm\nLONA 300x220cm\nLONA Backdrop 900x220cm\nLONA Testeira 9m x 25cm",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mwz3rdht-1kyu.jpg",
                         "imagens/foto-mwz3rdsf-20g.jpg",
@@ -2706,7 +2704,9 @@
                         "imagens/foto-mwz8qcjd-1ykg.jpg",
                         "imagens/foto-mx51xrdp-kzl.jpg"
                     ],
-        "updatedAt":  "2026-12-01T18:50:13.154Z"
+        "id":  165,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-02T11:19:43.142Z"
     },
     {
         "createdAt":  "2026-11-27T15:01:02.160Z",
@@ -2850,7 +2850,6 @@
     },
     {
         "createdAt":  "2026-11-30T18:58:07.942Z",
-        "id":  174,
         "cliente":  "Natália - Sapekas",
         "evento":  "Evento",
         "dataMontagem":  "2026-12-01",
@@ -2859,11 +2858,12 @@
         "local":  "UNP",
         "materiais":  "2 und painel 3,60 x 2,58",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx3msu9l-1odx.jpg"
                     ],
-        "updatedAt":  "2026-11-30T18:58:43.158Z"
+        "id":  174,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-02T11:19:43.142Z"
     },
     {
         "createdAt":  "2026-12-01T11:36:05.460Z",
