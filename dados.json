@@ -2682,14 +2682,16 @@
     },
     {
         "createdAt":  "2026-11-27T14:54:38.177Z",
+        "id":  165,
         "cliente":  "Alexandra",
         "evento":  "XVII CONGRESSO DE SAÚDE",
         "dataMontagem":  "2026-12-01",
         "horario":  "",
         "dataEvento":  "",
         "local":  "Praiamar Arena Hotel - Av. Sen. Salgado Filho, 1906 - Lagoa Nova (ao lado da Arena das Dunas",
-        "materiais":  "LONA 03 Unidades Balcão 98x98cm\nLONA 300x220cm\nLONA 300x220cm\nLONA Backdrop 900x220cm\nLONA Testeira 9m x 25cm",
+        "materiais":  "LONA 03 Unidades Balcão 98x98cm\nLONA 300x220cm\nLONA 300x220cm\nLONA Backdrop 900x220cm\nLONA Testeira 9m x 25cm\nLona 1,00 x 0,50m - secretária\nLona 1,00 x 2,00m - Bem vindos\nLona 6,00 x 1,00m\nLona 6x2m\nLona lado direito pórtico 1,00 x 2,00m\nLona lado esquerdo pórtico 1,00 x 2,00m\nLona pórtico 4,00 x 0,50m",
         "obs":  "",
+        "status":  "Montado",
         "imagens":  [
                         "imagens/foto-mwz3rdht-1kyu.jpg",
                         "imagens/foto-mwz3rdsf-20g.jpg",
@@ -2704,9 +2706,7 @@
                         "imagens/foto-mwz8qcjd-1ykg.jpg",
                         "imagens/foto-mx51xrdp-kzl.jpg"
                     ],
-        "id":  165,
-        "status":  "Montado",
-        "updatedAt":  "2026-12-02T11:19:43.142Z"
+        "updatedAt":  "2026-12-02T17:59:04.407Z"
     },
     {
         "createdAt":  "2026-11-27T15:01:02.160Z",
