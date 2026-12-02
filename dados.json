@@ -2651,7 +2651,7 @@
         "id":  163,
         "cliente":  "Adriana",
         "evento":  "",
-        "dataMontagem":  "2026-12-05",
+        "dataMontagem":  "2026-12-04",
         "horario":  "",
         "dataEvento":  "",
         "local":  "Garden",
@@ -2659,9 +2659,9 @@
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-
+                        "imagens/foto-mx62ajt8-1et2.jpg"
                     ],
-        "updatedAt":  "2026-11-26T20:27:35.074Z"
+        "updatedAt":  "2026-12-02T11:47:56.109Z"
     },
     {
         "cliente":  "Sales",
