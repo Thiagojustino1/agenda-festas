@@ -2655,13 +2655,13 @@
         "horario":  "",
         "dataEvento":  "",
         "local":  "Garden",
-        "materiais":  "Painel 3,00 x 2,50",
-        "obs":  "",
+        "materiais":  "Painel 3,50 x 2,40m",
+        "obs":  "ATENÇÃO! O tamanho do painel MUDOU agora é 3,50 x 2,40m",
         "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx62ajt8-1et2.jpg"
                     ],
-        "updatedAt":  "2026-12-02T11:47:56.109Z"
+        "updatedAt":  "2026-12-02T11:58:47.551Z"
     },
     {
         "cliente":  "Sales",
