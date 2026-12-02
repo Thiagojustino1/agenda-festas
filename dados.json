@@ -2977,12 +2977,13 @@
         "dataEvento":  "",
         "local":  "escola open school",
         "materiais":  "Painel  3,00 x 2,60 \nPainel 3,00 x 2,60 \nPainel 1,50 x 2,25",
-        "obs":  "os pisos será sem aplicação, levar os piso e os adesivos",
+        "obs":  "os pisos será sem aplicação, levar os pisos e os adesivos",
         "status":  "Agendado",
         "imagens":  [
-                        "imagens/foto-mx5248vp-1rz.jpg"
+                        "imagens/foto-mx5248vp-1rz.jpg",
+                        "imagens/foto-mx630smx-1mzw.jpg"
                     ],
-        "updatedAt":  "2026-12-02T11:37:52.234Z"
+        "updatedAt":  "2026-12-02T12:08:20.588Z"
     },
     {
         "cliente":  "Natália Barbalho",
