@@ -3001,5 +3001,22 @@
         "id":  182,
         "createdAt":  "2026-12-02T11:59:22.771Z",
         "updatedAt":  "2026-12-02T11:59:22.771Z"
+    },
+    {
+        "cliente":  "Claudia",
+        "evento":  "",
+        "dataMontagem":  "2026-12-12",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "Arena das Dunas",
+        "materiais":  "Painel 3x2,5",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  183,
+        "createdAt":  "2026-12-02T14:13:43.785Z",
+        "updatedAt":  "2026-12-02T14:13:43.785Z"
     }
 ]
