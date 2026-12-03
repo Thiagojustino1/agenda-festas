@@ -3056,11 +3056,13 @@
         "updatedAt":  "2026-12-03T19:16:39.824Z"
     },
     {
+        "createdAt":  "2026-12-03T20:07:34.651Z",
+        "id":  186,
         "cliente":  "Mateus",
         "evento":  "",
-        "dataMontagem":  "2026-12-03",
+        "dataMontagem":  "2026-12-08",
         "horario":  "",
-        "dataEvento":  "2026-12-03",
+        "dataEvento":  "2026-12-08",
         "local":  "Renata Motta - Monsenhor Honório, 218, Tirol, Natal/RN",
         "materiais":  "Painel 270x240cm\nPiso 275x300cm\nCubo de 50cm\nCubo de 60cm",
         "obs":  "Montagem pela manhã",
@@ -3068,8 +3070,6 @@
         "imagens":  [
                         "imagens/foto-mx7zky0u-7sw.jpg"
                     ],
-        "id":  186,
-        "createdAt":  "2026-12-03T20:07:34.651Z",
-        "updatedAt":  "2026-12-03T20:07:34.651Z"
+        "updatedAt":  "2026-12-03T20:08:18.451Z"
     }
 ]
