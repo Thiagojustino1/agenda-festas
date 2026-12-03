@@ -2568,14 +2568,14 @@
         "dataMontagem":  "2026-12-05",
         "horario":  "",
         "dataEvento":  "",
-        "local":  "Nau",
+        "local":  "NAU Frutos do Mar RN -  Av. Odilon Gomes de Lima, 1772 - Cidade Jardim, Natal - RN, 59078-400",
         "materiais":  "Painel 3,00 x 3,00",
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-
-                    ],
-        "updatedAt":  "2026-11-26T14:23:08.557Z"
+            "imagens/foto-mx7o8tp4-x3i.jpg"
+        ],
+        "updatedAt":  "2026-12-03T14:50:23.732Z"
     },
     {
         "createdAt":  "2026-11-25T18:50:04.220Z",
