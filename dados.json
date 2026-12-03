@@ -2573,8 +2573,8 @@
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-            "imagens/foto-mx7o8tp4-x3i.jpg"
-        ],
+                        "imagens/foto-mx7o8tp4-x3i.jpg"
+                    ],
         "updatedAt":  "2026-12-03T14:50:23.732Z"
     },
     {
@@ -3038,6 +3038,8 @@
         "updatedAt":  "2026-12-02T17:04:39.582Z"
     },
     {
+        "createdAt":  "2026-12-02T18:41:36.358Z",
+        "id":  185,
         "cliente":  "Isabelle Lins",
         "evento":  "",
         "dataMontagem":  "2026-12-04",
@@ -3048,10 +3050,9 @@
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-
+                        "imagens/foto-mx7xrgxx-6gc.jpg",
+                        "imagens/foto-mx7xrh28-16kq.jpg"
                     ],
-        "id":  185,
-        "createdAt":  "2026-12-02T18:41:36.358Z",
-        "updatedAt":  "2026-12-02T18:41:36.358Z"
+        "updatedAt":  "2026-12-03T19:16:39.824Z"
     }
 ]
