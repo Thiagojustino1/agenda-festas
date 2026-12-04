@@ -3088,5 +3088,22 @@
         "id":  187,
         "createdAt":  "2026-12-04T12:36:35.421Z",
         "updatedAt":  "2026-12-04T12:36:35.421Z"
+    },
+    {
+        "cliente":  "Tati decora",
+        "evento":  "",
+        "dataMontagem":  "2026-12-19",
+        "horario":  "",
+        "dataEvento":  "",
+        "local":  "",
+        "materiais":  "Painel 4x2,50m\nPainel 2x2,20m",
+        "obs":  "",
+        "status":  "Agendado",
+        "imagens":  [
+
+                    ],
+        "id":  188,
+        "createdAt":  "2026-12-04T20:03:03.876Z",
+        "updatedAt":  "2026-12-04T20:03:03.876Z"
     }
 ]
