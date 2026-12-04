@@ -3090,20 +3090,20 @@
         "updatedAt":  "2026-12-04T12:36:35.421Z"
     },
     {
+        "createdAt":  "2026-12-04T20:03:03.876Z",
+        "id":  188,
         "cliente":  "Tati decora",
         "evento":  "",
         "dataMontagem":  "2026-12-19",
         "horario":  "",
         "dataEvento":  "",
-        "local":  "",
+        "local":  "ed. Esmerinda de Loiola  R. Meira Brandão, 646, Natal,",
         "materiais":  "Painel 4x2,50m\nPainel 2x2,20m",
-        "obs":  "",
+        "obs":  "Ap 1301 pro porteiro interfonar\nKarol",
         "status":  "Agendado",
         "imagens":  [
 
                     ],
-        "id":  188,
-        "createdAt":  "2026-12-04T20:03:03.876Z",
-        "updatedAt":  "2026-12-04T20:03:03.876Z"
+        "updatedAt":  "2026-12-04T20:38:39.686Z"
     }
 ]
