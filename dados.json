@@ -2917,6 +2917,8 @@
         "updatedAt":  "2026-12-01T17:10:04.541Z"
     },
     {
+        "createdAt":  "2026-12-01T14:21:27.003Z",
+        "id":  178,
         "cliente":  "Fabia",
         "evento":  "Construtora São Carlos",
         "dataMontagem":  "2026-12-19",
@@ -2927,11 +2929,9 @@
         "obs":  "",
         "status":  "Agendado",
         "imagens":  [
-
+                        "imagens/foto-mx9971s3-24bg.jpg"
                     ],
-        "id":  178,
-        "createdAt":  "2026-12-01T14:21:27.003Z",
-        "updatedAt":  "2026-12-01T14:21:27.003Z"
+        "updatedAt":  "2026-12-04T17:24:28.717Z"
     },
     {
         "createdAt":  "2026-12-01T14:24:57.668Z",
