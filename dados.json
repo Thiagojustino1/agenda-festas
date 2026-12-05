@@ -2648,7 +2648,6 @@
     },
     {
         "createdAt":  "2026-11-26T20:22:45.457Z",
-        "id":  163,
         "cliente":  "Adriana",
         "evento":  "",
         "dataMontagem":  "2026-12-04",
@@ -2657,11 +2656,12 @@
         "local":  "Garden - Av Amintas Barros, 2673 Lagoa Nova",
         "materiais":  "Painel 3,50 x 2,40m",
         "obs":  "ATENÇÃO! O tamanho do painel MUDOU agora é 3,50 x 2,40m",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx62ajt8-1et2.jpg"
                     ],
-        "updatedAt":  "2026-12-02T12:00:48.827Z"
+        "id":  163,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-05T13:22:48.363Z"
     },
     {
         "cliente":  "Sales",
@@ -2901,7 +2901,6 @@
     },
     {
         "createdAt":  "2026-12-01T12:48:51.878Z",
-        "id":  177,
         "cliente":  "Alberto",
         "evento":  "",
         "dataMontagem":  "2026-12-04",
@@ -2910,11 +2909,12 @@
         "local":  "avenida governador Silvio Pedrosa, 312, condomínio Manoel Augusto, apto 900, areia preta",
         "materiais":  "Painel 3,00 x 2,00",
         "obs":  "Salão de festa - moradora Luanna",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx4ycyzg-skx.jpg"
                     ],
-        "updatedAt":  "2026-12-01T17:10:04.541Z"
+        "id":  177,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-05T13:22:48.363Z"
     },
     {
         "createdAt":  "2026-12-01T14:21:27.003Z",
@@ -2959,13 +2959,13 @@
         "local":  "Let\u0027s Party - Rua Dr. Poty Nóbrega, 338 - Lagoa Nova, Natal - RN, 59056-180",
         "materiais":  "Painel 4,65 x 2,65m\nPiso 4,65 x 2,90m",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx4tc7q4-7u4.jpg"
                     ],
-        "id":  180,
         "createdAt":  "2026-12-01T14:49:31.181Z",
-        "updatedAt":  "2026-12-01T14:49:31.181Z"
+        "id":  180,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-05T13:22:48.363Z"
     },
     {
         "createdAt":  "2026-12-01T17:30:01.763Z",
@@ -3039,7 +3039,6 @@
     },
     {
         "createdAt":  "2026-12-02T18:41:36.358Z",
-        "id":  185,
         "cliente":  "Isabelle Lins",
         "evento":  "",
         "dataMontagem":  "2026-12-04",
@@ -3048,12 +3047,13 @@
         "local":  "retirada na loja",
         "materiais":  "Painel 1,00 x 2,00 boleado\nPainel 1,00 x 2,00 retangular",
         "obs":  "",
-        "status":  "Agendado",
         "imagens":  [
                         "imagens/foto-mx7xrgxx-6gc.jpg",
                         "imagens/foto-mx7xrh28-16kq.jpg"
                     ],
-        "updatedAt":  "2026-12-03T19:16:39.824Z"
+        "id":  185,
+        "status":  "Montado",
+        "updatedAt":  "2026-12-05T13:22:48.363Z"
     },
     {
         "createdAt":  "2026-12-03T20:07:34.651Z",
